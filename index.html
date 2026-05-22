@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FutureSoft – Next-generation digital solutions: Game Dev, Web, Mobile, AI, Cloud & UI/UX Design." />
+  <title>FutureSoft | We Build Digital Futures</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <i class="fa-solid fa-hexagon-nodes"></i>
+        <span>FutureSoft</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Systems...</p>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-outline"></div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div id="scroll-progress"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="FutureSoft Home">
+        <i class="fa-solid fa-hexagon-nodes"></i>
+        <span>FutureSoft</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-primary nav-cta">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Full-screen Nav -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-primary mobile-cta">Get Started</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero" aria-label="Hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-bg-mesh"></div>
+
+    <div class="hero-content">
+      <div class="hero-left" data-aos="fade-right" data-aos-duration="900">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>WE BUILD DIGITAL FUTURES</span>
+        </div>
+        <h1 class="hero-title">
+          We Build<br>
+          <span class="gradient-text" id="typed-text"></span><span class="cursor-blink">|</span><br>
+          &amp; Apps.
+        </h1>
+        <p class="hero-sub">FutureSoft delivers next-generation digital solutions that empower brands, engage users, and drive real results.</p>
+        <div class="hero-ctas">
+          <a href="#services" class="btn-primary magnetic">Our Services <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#portfolio" class="btn-outline magnetic">Start Project <i class="fa-solid fa-rocket"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-avatars">
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="Client" loading="lazy" />
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Aneka" alt="Client" loading="lazy" />
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Milo" alt="Client" loading="lazy" />
+            </div>
+            <div>
+              <strong class="counter" data-target="150">0</strong><span>+</span>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong class="counter" data-target="250">0</strong><span>+</span>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong class="counter" data-target="98">0</strong><span>%</span>
+            <p>Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+        <div class="hero-illustration">
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+          <div class="hero-monitor">
+            <div class="monitor-screen">
+              <div class="code-line" style="--w:80%"></div>
+              <div class="code-line" style="--w:60%; --c:#00e5ff"></div>
+              <div class="code-line" style="--w:90%"></div>
+              <div class="code-line" style="--w:50%; --c:#8b5cf6"></div>
+              <div class="code-line" style="--w:70%"></div>
+              <div class="code-line" style="--w:40%; --c:#00e5ff"></div>
+              <div class="code-line" style="--w:85%"></div>
+              <div class="code-line" style="--w:55%; --c:#8b5cf6"></div>
+            </div>
+          </div>
+          <!-- Floating Icons -->
+          <div class="float-icon fi-1" aria-hidden="true"><i class="fa-brands fa-react"></i></div>
+          <div class="float-icon fi-2" aria-hidden="true"><i class="fa-brands fa-js"></i></div>
+          <div class="float-icon fi-3" aria-hidden="true"><i class="fa-brands fa-node-js"></i></div>
+          <div class="float-icon fi-4" aria-hidden="true"><i class="fa-brands fa-html5"></i></div>
+          <div class="float-icon fi-5" aria-hidden="true"><i class="fa-brands fa-python"></i></div>
+          <div class="float-icon fi-6" aria-hidden="true"><i class="fa-brands fa-unity"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>SCROLL DOWN</span>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="services section-pad" aria-label="Services">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">OUR SERVICES</span>
+          <h2>Powerful Solutions<br>For Your <span class="gradient-text">Business</span></h2>
+        </div>
+        <div class="section-header-right">
+          <p>We combine creativity, technology, and strategy to build powerful digital products.</p>
+          <a href="#contact" class="btn-outline-sm">View All Services <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-gamepad"></i></div>
+          <h3>Game Development</h3>
+          <p>High-performance games for all platforms with stunning visuals and engaging gameplay.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 3D / 2D Game Design</li>
+            <li><i class="fa-solid fa-check"></i> Multiplayer Systems</li>
+            <li><i class="fa-solid fa-check"></i> Live Ops &amp; Support</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+        <!-- Card 2 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-aos-delay="80" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <p>Modern, responsive websites and web apps built for speed, performance &amp; scale.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Custom Websites</li>
+            <li><i class="fa-solid fa-check"></i> Web Applications</li>
+            <li><i class="fa-solid fa-check"></i> E-commerce Solutions</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+        <!-- Card 3 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-aos-delay="160" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3>Mobile Apps</h3>
+          <p>Native &amp; cross-platform mobile apps that deliver seamless user experiences.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> iOS Development</li>
+            <li><i class="fa-solid fa-check"></i> Android Development</li>
+            <li><i class="fa-solid fa-check"></i> Cross-Platform Apps</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+        <!-- Card 4 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-aos-delay="80" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive designs that convert visitors into loyal customers.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> User Research</li>
+            <li><i class="fa-solid fa-check"></i> Wireframing</li>
+            <li><i class="fa-solid fa-check"></i> Prototyping</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+        <!-- Card 5 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-aos-delay="160" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>AI Solutions</h3>
+          <p>Intelligent solutions that automate workflows and unlock new possibilities.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> AI Integration</li>
+            <li><i class="fa-solid fa-check"></i> Machine Learning</li>
+            <li><i class="fa-solid fa-check"></i> Automation</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+        <!-- Card 6 -->
+        <article class="service-card glass-card tilt-card" data-aos="fade-up" data-aos-delay="240" data-tilt>
+          <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3>Cloud Services</h3>
+          <p>Secure, scalable, and reliable cloud infrastructure for modern businesses.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Cloud Architecture</li>
+            <li><i class="fa-solid fa-check"></i> DevOps &amp; CI/CD</li>
+            <li><i class="fa-solid fa-check"></i> Cloud Migration</li>
+          </ul>
+          <div class="card-glow"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="portfolio section-pad" aria-label="Portfolio">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">OUR PORTFOLIO</span>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+        <a href="#contact" class="btn-outline-sm">View All Projects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+      <!-- Filter -->
+      <div class="portfolio-filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="game">Game Dev</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+      </div>
+
+      <div class="portfolio-bento" id="portfolio-grid">
+        <!-- Project 1 – large -->
+        <article class="bento-card bento-large" data-category="game" data-aos="fade-up">
+          <div class="bento-img" style="background: linear-gradient(135deg, #0b1120 0%, #1a0533 100%)">
+            <div class="bento-overlay">
+              <div class="project-badges">
+                <span class="badge badge-game">Game Development</span>
+              </div>
+              <h3>FPS Game</h3>
+              <p>Next-gen multiplayer first-person shooter built in Unreal Engine 5.</p>
+              <div class="project-tech">
+                <span>Unreal Engine 5</span>
+                <span>C++</span>
+                <span>Multiplayer</span>
+              </div>
+              <button class="btn-primary btn-sm" onclick="openModal('fps')">Live Preview <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="bento-visual game-visual">
+              <div class="game-particles"></div>
+              <i class="fa-solid fa-gamepad bento-icon"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="bento-card bento-medium" data-category="web" data-aos="fade-up" data-aos-delay="80">
+          <div class="bento-img" style="background: linear-gradient(135deg, #030d1f 0%, #001a33 100%)">
+            <div class="bento-overlay">
+              <div class="project-badges">
+                <span class="badge badge-web">Web Development</span>
+              </div>
+              <h3>Ecommerce Website</h3>
+              <p>High-performance online store with modern UI/UX.</p>
+              <div class="project-stats">
+                <div><strong>+120%</strong><span>Sales Increase</span></div>
+                <div><strong>+90%</strong><span>Performance</span></div>
+              </div>
+              <button class="btn-primary btn-sm" onclick="openModal('ecom')">Preview <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="bento-visual web-visual">
+              <i class="fa-solid fa-cart-shopping bento-icon"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="bento-card bento-small" data-category="mobile" data-aos="fade-up" data-aos-delay="120">
+          <div class="bento-img" style="background: linear-gradient(135deg, #0a001a 0%, #1a003a 100%)">
+            <div class="bento-overlay">
+              <div class="project-badges">
+                <span class="badge badge-mobile">Mobile Apps</span>
+              </div>
+              <h3>Mobile Chat App</h3>
+              <p>Real-time messaging app with advanced features.</p>
+              <button class="btn-primary btn-sm" onclick="openModal('chat')">Preview <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="bento-visual mobile-visual">
+              <i class="fa-solid fa-comments bento-icon"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="bento-card bento-medium" data-category="ai" data-aos="fade-up" data-aos-delay="160">
+          <div class="bento-img" style="background: linear-gradient(135deg, #001020 0%, #00203a 100%)">
+            <div class="bento-overlay">
+              <div class="project-badges">
+                <span class="badge badge-ai">AI Solutions</span>
+              </div>
+              <h3>AI Dashboard</h3>
+              <p>Smart analytics dashboard with AI-powered insights.</p>
+              <div class="project-stats">
+                <div><strong>+90%</strong><span>Accuracy</span></div>
+                <div><strong>-60%</strong><span>Manual Work</span></div>
+              </div>
+              <button class="btn-primary btn-sm" onclick="openModal('ai')">Preview <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="bento-visual ai-visual">
+              <i class="fa-solid fa-chart-line bento-icon"></i>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MODAL ========== -->
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Project Details">
+    <div class="modal-box glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ========== TECH STACK ========== -->
+  <section class="tech section-pad" aria-label="Technologies">
+    <div class="container">
+      <div class="section-center" data-aos="fade-up">
+        <span class="section-tag">TECHNOLOGIES WE USE</span>
+      </div>
+      <div class="marquee-wrapper" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="tech-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+          <div class="tech-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="tech-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+          <div class="tech-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+          <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+          <div class="tech-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="tech-item"><i class="fa-brands fa-unity"></i><span>Unity</span></div>
+          <div class="tech-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+          <div class="tech-item"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+          <div class="tech-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="tech-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+          <div class="tech-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="tech-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+          <div class="tech-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+          <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+          <div class="tech-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="tech-item"><i class="fa-brands fa-unity"></i><span>Unity</span></div>
+          <div class="tech-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+          <div class="tech-item"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+          <div class="tech-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials section-pad" aria-label="Testimonials">
+    <div class="container">
+      <div class="section-center" data-aos="fade-up">
+        <span class="section-tag">TESTIMONIALS</span>
+        <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+      </div>
+      <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="testimonial-card glass-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"FutureSoft transformed our idea into a high-performing product. The team is exceptional!"</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="reviewer">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Alex Johnson" loading="lazy" />
+                <div>
+                  <strong>Alex Johnson</strong>
+                  <span>CEO, GameX Studio</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-card glass-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"Professional, creative, and highly skilled. They delivered beyond our expectations every time."</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="reviewer">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="Sarah Williams" loading="lazy" />
+                <div>
+                  <strong>Sarah Williams</strong>
+                  <span>Founder, TrendyShop</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-card glass-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"Their AI solutions increased our productivity by 60%. Amazing work with real impact!"</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="reviewer">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Michael" alt="Michael Brown" loading="lazy" />
+                <div>
+                  <strong>Michael Brown</strong>
+                  <span>CTO, DataCorp</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-card glass-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"From wireframe to launch in record time. The attention to detail in UI/UX is outstanding."</p>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="reviewer">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Emma" alt="Emma Chen" loading="lazy" />
+                <div>
+                  <strong>Emma Chen</strong>
+                  <span>Product Lead, NeoDesign</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about section-pad" aria-label="About">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left" data-aos="fade-right">
+          <span class="section-tag">ABOUT US</span>
+          <h2>Building the <span class="gradient-text">Future</span>, One Pixel at a Time</h2>
+          <p>FutureSoft is a next-generation digital agency founded by engineers, designers, and strategists passionate about creating technology that matters. We've partnered with startups, enterprises, and innovators worldwide to ship products that users love.</p>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="t-dot"></div>
+              <div>
+                <strong>2019 – Founded</strong>
+                <p>Started with a team of 5 engineers in San Francisco.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="t-dot"></div>
+              <div>
+                <strong>2021 – 100 Projects</strong>
+                <p>Reached a milestone of 100 shipped products globally.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="t-dot"></div>
+              <div>
+                <strong>2023 – AI Division</strong>
+                <p>Launched dedicated AI &amp; machine learning practice.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="t-dot"></div>
+              <div>
+                <strong>2024 – Global Reach</strong>
+                <p>Expanded to 20+ countries with 150+ satisfied clients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right" data-aos="fade-left" data-aos-delay="100">
+          <div class="about-stats">
+            <div class="about-stat glass-card">
+              <i class="fa-solid fa-users"></i>
+              <strong class="counter" data-target="150">0</strong><span>+</span>
+              <p>Clients Worldwide</p>
+            </div>
+            <div class="about-stat glass-card">
+              <i class="fa-solid fa-code"></i>
+              <strong class="counter" data-target="250">0</strong><span>+</span>
+              <p>Projects Shipped</p>
+            </div>
+            <div class="about-stat glass-card">
+              <i class="fa-solid fa-award"></i>
+              <strong class="counter" data-target="30">0</strong><span>+</span>
+              <p>Awards Won</p>
+            </div>
+            <div class="about-stat glass-card">
+              <i class="fa-solid fa-earth-americas"></i>
+              <strong class="counter" data-target="20">0</strong><span>+</span>
+              <p>Countries Served</p>
+            </div>
+          </div>
+
+          <div class="team-cards">
+            <div class="team-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jordan" alt="Jordan Lee" loading="lazy" />
+              <strong>Jordan Lee</strong>
+              <span>Founder &amp; CEO</span>
+            </div>
+            <div class="team-card glass-card" data-aos="zoom-in" data-aos-delay="280">
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mia" alt="Mia Park" loading="lazy" />
+              <strong>Mia Park</strong>
+              <span>Head of Design</span>
+            </div>
+            <div class="team-card glass-card" data-aos="zoom-in" data-aos-delay="360">
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Devon" alt="Devon Rao" loading="lazy" />
+              <strong>Devon Rao</strong>
+              <span>Lead Engineer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact section-pad" aria-label="Contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left" data-aos="fade-right">
+          <span class="section-tag">LET'S WORK TOGETHER</span>
+          <h2>Let's Build Something <span class="gradient-text">Amazing</span> Together</h2>
+          <p>Have a project in mind or just want to say hello? We'd love to hear from you.</p>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span>Email Us</span>
+                <a href="mailto:hello@futuresoft.dev">hello@futuresoft.dev</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span>Location</span>
+                <p>San Francisco, CA, USA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right" data-aos="fade-left" data-aos-delay="100">
+          <form id="contact-form" class="contact-form glass-card" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="fname" name="name" placeholder=" " required autocomplete="name" />
+                <label for="fname">Your Name</label>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <input type="email" id="femail" name="email" placeholder=" " required autocomplete="email" />
+                <label for="femail">Your Email</label>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="text" id="fsubject" name="subject" placeholder=" " required />
+              <label for="fsubject">Subject</label>
+              <span class="field-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="fmessage" name="message" rows="4" placeholder=" " required></textarea>
+              <label for="fmessage">Your Message</label>
+              <span class="field-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn-primary submit-btn">
+              <span class="btn-text">Send Message <i class="fa-solid fa-paper-plane"></i></span>
+              <span class="btn-loading" style="display:none"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-success" id="form-success" role="alert" aria-live="polite" style="display:none">
+              <i class="fa-solid fa-circle-check"></i> Message sent! We'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BAND ========== -->
+  <div class="cta-band" data-aos="fade-up">
+    <div class="container cta-band-inner">
+      <div>
+        <h3>Ready to bring your ideas to life?</h3>
+        <p>Let's build the future together.</p>
+      </div>
+      <a href="#contact" class="btn-primary magnetic">Start Your Project <i class="fa-solid fa-rocket"></i></a>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <i class="fa-solid fa-hexagon-nodes"></i>
+            <span>FutureSoft</span>
+          </a>
+          <p>We build next-gen digital products that drive growth and create impact.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Game Development</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">AI Solutions</a></li>
+            <li><a href="#services">Cloud Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe to get the latest updates and insights from us.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email" aria-label="Email for newsletter" />
+            <button class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FutureSoft. All Rights Reserved.</p>
+        <p>Built with <i class="fa-solid fa-heart" style="color:#00e5ff"></i> &amp; precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
